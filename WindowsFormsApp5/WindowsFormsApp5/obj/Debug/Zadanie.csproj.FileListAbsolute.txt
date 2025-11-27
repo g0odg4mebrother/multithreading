@@ -1,0 +1,9 @@
+C:\Users\влад\source\repos\WindowsFormsApp5\WindowsFormsApp5\obj\Debug\Zadanie.csproj.AssemblyReference.cache
+C:\Users\влад\source\repos\WindowsFormsApp5\WindowsFormsApp5\obj\Debug\WindowsFormsApp5.Properties.Resources.resources
+C:\Users\влад\source\repos\WindowsFormsApp5\WindowsFormsApp5\obj\Debug\Zadanie.csproj.GenerateResource.cache
+C:\Users\влад\source\repos\WindowsFormsApp5\WindowsFormsApp5\obj\Debug\Zadanie.csproj.CoreCompileInputs.cache
+C:\Users\влад\source\repos\WindowsFormsApp5\WindowsFormsApp5\bin\Debug\WindowsFormsApp5.exe.config
+C:\Users\влад\source\repos\WindowsFormsApp5\WindowsFormsApp5\bin\Debug\WindowsFormsApp5.exe
+C:\Users\влад\source\repos\WindowsFormsApp5\WindowsFormsApp5\bin\Debug\WindowsFormsApp5.pdb
+C:\Users\влад\source\repos\WindowsFormsApp5\WindowsFormsApp5\obj\Debug\WindowsFormsApp5.exe
+C:\Users\влад\source\repos\WindowsFormsApp5\WindowsFormsApp5\obj\Debug\WindowsFormsApp5.pdb
